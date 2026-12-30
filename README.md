@@ -66,7 +66,7 @@ The project implements three visualization systems.
    git clone https://github.com/Mejorarsim/Information-Visualization.git
    cd Information-Visualization
    ```
-2. Open `SystemA.html`, `SystemB.html` or `SystemC.html` in a web browser. Each file is a self contained interactive chart.
+2. Open `SystemA.html`, `SystemB.html` or `SystemC.html` in a web browser. Each file is an interactive chart. The charts load the Vega libraries from a CDN, so an internet connection is needed.
 
 `Information Visulization.mp4` is a recorded walkthrough of the three systems.
 
